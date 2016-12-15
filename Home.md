@@ -9,6 +9,6 @@ cozmo_fsm
 
 [[simple_cli]]
 
-[simple_cli]
+[[simple_cli]]
 
 [simple-cli]
