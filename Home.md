@@ -4,4 +4,6 @@ Welcome to the Cozmopedia wiki!
 
 [[world_viewer tool]]
 
+[[state machine shorthand]]
+
 [[cozmo_fsm package]]
