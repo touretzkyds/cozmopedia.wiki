@@ -5,8 +5,8 @@ Node classes must be subclasses of [[StateNode]]. The syntax for constructing a 
 :: ''label'': NodeClass(''arguments'')
 
 The label is optional, but can be useful when tracing a state machine with lots of similar nodes. The colon indicates that this a label definition rather than a reference to a label defined elsewhere. A node must have a label for a transition to refer to it explicitly. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
+Examples:
 
-: '''Examples:'''
 :: greet: Say("Hello world")
 :: wait: StateNode()
 :: Forward(50)
@@ -22,8 +22,8 @@ The transition label is optional and usually omitted, but is useful when tracing
 The type can be either a full class name or an abbreviation. Abbreviations are defined for the most common transition types as indicated in the table below.
 
 Unlike in Python, the argument list for a transition is optional. If there are no arguments, it is legal to write just the transition class name with no following parentheses.
+Examples (omitting the source and destination):
 
-: '''Examples (omitting the source and destination):'''
 :: =C=>
 :: =T(5)=>
 :: =mylabel:MyTransition("spam",42)=>
