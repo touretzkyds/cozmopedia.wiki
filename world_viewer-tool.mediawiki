@@ -5,7 +5,6 @@ From within [[simple_cli tool|simple_cli]] type "viewer(robot)" to start the wor
 
 ===Keyboard Commands===
 {|
-|+Keyboard Commands
 !Key!!Function
 |-
 |a||Translate gazepoint left
