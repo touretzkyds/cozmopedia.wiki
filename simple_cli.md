@@ -10,9 +10,12 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 * exit: quit all the running activities
 
 * monitor(robot[, Event]):
-.. Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
+Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
 
-* unmonitor(robot[, Event]): Turn offf monitoring.
+
+* unmonitor(robot[, Event]):
+Turn offf monitoring.
+
 
 * viewer(robot): Start a 3D real-time model of the World around Cozmo. See the world_viewer documentation for a list of commands.
 
