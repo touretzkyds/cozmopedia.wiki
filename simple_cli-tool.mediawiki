@@ -2,7 +2,7 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 
 The variable '''ans''' is set to the result of evaluating the last expression.
 
-simple_cli cannot fully replicate the functionality of the regular Python CLI. In particular, it cannot evaluate '''def''' or '''class''' statements; these give a syntax error.
+simple_cli provides command line editing and history similar to the regular Python CLI, but it cannot fully replicate the functionality of the regular Python CLI. In particular, it cannot evaluate '''def''' or '''class''' statements; these give a syntax error.
 
 === Invoking simple_cli ===
 * From the shell, type "simple_cli" to start Python and connect to the robot. Note: cozmo-tools must be on your search path.
