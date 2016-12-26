@@ -26,7 +26,7 @@ Unlike in Python, the argument list for a transition is optional. If there are n
 : '''Examples (omitting the source and destination):'''
 :: =C=>
 :: =T(5)=>
-:: =MyTransition("spam",42)=>
+:: =mylabel:MyTransition("spam",42)=>
 
 ===Chaining===
 Node and transition definitions can be chained together to form linear sequences.
