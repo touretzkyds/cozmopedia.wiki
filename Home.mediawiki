@@ -9,7 +9,7 @@
 [[the charger]]
 
 ===The cozmo-tools Collection===
-Available in the [https://github.com/touretzkyds/cozmo-tools|cozmo-tools] GitHub repository.
+Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
 
 [[simple_cli tool]]
 
