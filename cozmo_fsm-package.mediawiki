@@ -4,8 +4,8 @@ The cozmo_fsm package provides a finite state machine (FSM) programming facility
 : 
 * [[state machine shorthand]] is the notation used for describing state machines.
 
-* Important classes: [[StateNode]], [[Transition]], [[Event]]
+* Important classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[Event class|Event]]
 
 * The [[genfsm tool]] translates state machine definitions into Python code.
 
-* The [[simple_cli]] tool can be used to run and trace state machines.
+* The [[simple_cli tool]] can be used to run and trace state machines.
