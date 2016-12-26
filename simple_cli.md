@@ -9,7 +9,8 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 ## simple_cli Commands
 * exit: quit all the running activities
 
-* monitor(robot[, Event]): Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
+* monitor(robot[, Event]):
+> Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
 
 * unmonitor(robot[, Event]): Turn offf monitoring.
 
