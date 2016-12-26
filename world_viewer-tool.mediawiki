@@ -14,6 +14,8 @@ The robot is normally displayed dimmed; it is highlighted whenever it's charging
 
 Coordinate axes: x (forward) is red, y (left) is green, and z (up) is blue.
 
+The gazepoint is displayed as a yellow dot. The view can be adjusted using keyboard commands that either translate the gazepoint or orbit the camera around the gazepoint.
+
 ===Keyboard Commands===
 {|
 !Key!!Function
