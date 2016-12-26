@@ -26,5 +26,21 @@ From within [[simple_cli tool|simple_cli]] type "viewer(robot)" to start the wor
 !scope="row" colspan="2"|
 |-
 |left-arrow||Orbit camera left
+|-
+|right-arrow||Orbit camera right
+|-
+|up-arrow||Orbit camera upward
+|-
+|down-arrow||Orbit camera downward
+|-
+!scope="row" colspan="2"|
+|-
+|x||Toggle axes
+|-
+|z||Reset to initial view
+|-
+|v||Display current view parameters
+|-
+|h||Print help
 |}
 
