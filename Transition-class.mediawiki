@@ -28,7 +28,7 @@ Calls to these methods are generated automatically by [[genfsm tool|genfsm]].
 : 
 
 set_name(''name'')
-: Sets the name of the transition
+: Sets the name of the transition.
 
 add_sources(''nodes...'')
 : Adds source nodes to the transition. Note: all sources and destinations must have the same parent node.
