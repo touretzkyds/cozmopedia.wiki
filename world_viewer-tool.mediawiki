@@ -18,5 +18,12 @@ From within [[simple_cli tool|simple_cli]] type "viewer(robot)" to start the wor
 |<||Zoom in
 |-
 |>||Zoom out
+|-
+|page-up||Translate gazepoint up
+|-
+|page-down||Translate gazepoint down
+|-
+|-
+|left-arrow||Orbit camera left
 |}
 
