@@ -45,6 +45,10 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 [[Voice Control Demos]]
 
+===Multi-Robot Operation===
+
+[[Multi-Robot Resources]]
+
 ===Other Resources===
 
 [[Demo Collections]]
