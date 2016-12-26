@@ -33,4 +33,4 @@ set_name(''name'')
 : Sets the name of the node. Normally filled in by [[genfsm tool|genfsm]].
 
 set_parent(''parent'')
-: Set's the node's parent to ''parent'', which must be an instance of StateNode or one of its subclasses. Normally filled in my [[genfsm tool|genfsm]].
+: Set's the node's parent to ''parent'', which must be an instance of StateNode or one of its subclasses. Normally filled in by [[genfsm tool|genfsm]].
