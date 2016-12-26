@@ -1,5 +1,7 @@
 <h1>'''Welcome to the Cozmopedia wiki!'''</h1>
 
+Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon University. It is not affiliated with or authorized by Anki. For Anki's official Cozmo web site, click [https://anki.com/en-us/cozmo here].
+
 ===Cozmo Hardware and SDK Concepts===
 
 [[light cubes]]
