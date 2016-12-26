@@ -7,7 +7,7 @@ world_viewer
 cozmo_fsm
 
 
-[[simple_cli]]
+[[simple_cli tool]]
 
 [[simple_cli]]
 
