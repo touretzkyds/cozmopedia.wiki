@@ -23,7 +23,7 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 [[genfsm tool]]
 
-===State Machines===
+===Finite State Machines===
 
 [[cozmo_fsm package]]
 
