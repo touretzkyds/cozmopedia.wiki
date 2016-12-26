@@ -40,7 +40,7 @@ simple_cli provides command line editing and history similar to the regular Pyth
 
 ===Special Variables===
 simple_cli provides several variables for user convenience.
-* SDK variables: '''robot''', '''charger''', '''light_cubes''', '''cube1''', '''cube2''', '''cube3'''
+* SDK objects: '''robot''', '''world''', '''charger''', '''light_cubes''', '''cube1''', '''cube2''', '''cube3'''.
 
 * The variable '''ans''' is set to the result of evaluating the last expression.
 
