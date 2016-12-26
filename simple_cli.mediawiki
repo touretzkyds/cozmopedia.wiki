@@ -10,11 +10,11 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 ; exit
 ::: Quit all the running activities.
 
-; monitor(robot<nowiki>[, Event]</nowiki>)
+; monitor(robot, event=None)
 ::: Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
 
-; unmonitor(robot<nowiki>[, Event]</nowiki>)
-::: Turn off monitoring.
+; unmonitor(robot, event=None)
+::: Turn off monitoring of a specific SDK event type, or all events.
 
 ; viewer(robot)
 ::: Start a 3D real-time model of the World around Cozmo. See the world_viewer documentation for a list of commands.
@@ -26,3 +26,11 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 :::Sets the FSM trace level, from 0 to 9. With no argument, returns the current trace level.
 :::: 0 : No tracing.
 :::: 1 : State node start.
+:::: 2 : State node start and stop.
+:::: 3 : Transition firing.
+:::: 4 : Transition start and stop.
+:::: 5 : Event listener invocation.
+:::: 6 : Polling.
+:::: 7 : Await satisfied.
+:::: 8 : Event posting.
+:::: 9 : Task cancellation.
