@@ -1,4 +1,4 @@
-Transition is the base class for all state machine transitions. cozmo_fsm provides a collection of built-in transition types such as CompletionTrans and TimerTrans that are subclasses (directly or indirectly) of Transition. You can also make your own node classes by subclassing Transition.
+Transition is the base class for all state machine transitions. The [[cozmo_fsm package]] provides a collection of built-in transition types such as CompletionTrans and TimerTrans that are subclasses (directly or indirectly) of Transition. You can also make your own node classes by subclassing Transition.
 
 ===Methods to Override===
 
