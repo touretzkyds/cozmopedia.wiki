@@ -2,8 +2,20 @@ StateNode is the base class for all state machine nodes. cozmo_fsm provides a co
 
 StateNode provides six methods that users can override:
 
+'''def''' __init__(self):
+Initialization method. Be sure to include a call to super().__init__() as part of your __init__ method.
+
 '''def''' start(self, event=None):
-: This defines the action that should be taken when the node is activated. Be sure to include a call to super().start(event) as part of your start function.
+: This defines the action that should be taken when the node is activated. Be sure to include a call to super().start(event) as part of your start method.
 
 '''def''' stop(self):
-: The action that should be taken when a state node is deactivated. Not usually needed, but useful for cleanup actions. Be sure to include a call to super().stop() as part of your stop function.
+: The action that should be taken when a state node is deactivated. Not usually needed, but useful for cleanup actions. Be sure to include a call to super().stop() as part of your stop method.
+
+'''def''' poll(self):
+: Method called repeatedly when polling is requested by supplying a value for self.polling_interval.
+
+'''def''' handle_event(self,event):
+: Method that will be called by the cozmo_fsm event router if the node has subscribed to cozmo_fsm events. This is not typically necessary, as event handling is usually done by transitions. But it is available if a node wants to listen for events.
+
+'''def''' setup(self):
+: Method used to construct a child state machine for whom this node will be the parent. The setup method is normally generated automatically by [[genfsm]] when you write a state machine in the shorthand notation.
