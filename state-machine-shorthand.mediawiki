@@ -45,4 +45,5 @@ To create a state machine you define a node class for the parent (must be a subc
  def Greet(StateNode):
      $setup {
          Say("hello world") =C=> StateNode =T(5)=> Say("Bye-bye now.")
-     }```
+     }
+```
