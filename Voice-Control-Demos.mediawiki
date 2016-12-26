@@ -6,6 +6,8 @@ Cozmo has no microphone, so voice recognition must be done through the computer 
 
 * [https://github.com/cozplay/cozplay-demos/blob/master/speech-recognition/speech_recogniton_cozmo.py Speech Recognition] demo from the [https://github.com/cozplay/cozplay-demos Cozplay] demo collection. Brief [https://forums.anki.com/t/speech-recognition-cozplay-04/2795 description] on the Cozmo SDK Forum.
 
+* [https://forums.anki.com/t/controlling-cozmo-via-voice-commands/1183 Controlling Cozmo via voice commands] post on Cozmo SDK Forum (uses SpeechRecognition and PyAudio packages).
+
 ===Resources===
 
 * [https://pypi.python.org/pypi/SpeechRecognition/ SpeechRecognition] package for Python.
