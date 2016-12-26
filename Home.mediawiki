@@ -1,4 +1,4 @@
-<font size="+5">'''Welcome to the Cozmopedia wiki!'''</font>
+<h1>'''Welcome to the Cozmopedia wiki!'''</h1>
 
 ===Cozmo Hardware and SDK Concepts===
 
