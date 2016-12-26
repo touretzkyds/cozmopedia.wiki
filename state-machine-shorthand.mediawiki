@@ -13,7 +13,7 @@ The label is optional. If omitted, a label will be automatically generated based
 
 ===Transition Notation===
 Transition classes must be subclasses of [[Transition]]. The syntax ofr constructing a transition instance is:
-:: =''label'':type(''arguments'')=>
+:: =''label'': type(''arguments'')=>
 
 The label is optional. If omitted, a label will be automatically generated based on the transition class name. Labels must be unique within a state machine and must be legal Python variable names.
 
