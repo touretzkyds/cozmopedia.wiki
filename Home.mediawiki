@@ -45,4 +45,4 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 [[Voice Control Demos]]
 
-===Demos===
+===Demo Collections===
