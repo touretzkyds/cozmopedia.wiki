@@ -1,4 +1,4 @@
-StateNode is the base class for all state machine nodes. cozmo_fsm provides a collection of built-in node types such as Say and Turn that are subclasses (directly or indirectly) of StateNode. You can also make your own node classes by subclassing StateNode.
+StateNode is the base class for all state machine nodes. The [[cozmo_fsm package]] provides a collection of built-in node types such as Say and Turn that are subclasses (directly or indirectly) of StateNode. You can also make your own node classes by subclassing StateNode.
 
 ===Methods to Override===
 
