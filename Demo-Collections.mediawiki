@@ -1,0 +1,5 @@
+Chatbot resources are described [https://forums.anki.com/t/has-anyone-programmed-chatbot-in-cosmo-yet/3518 here].
+
+[https://github.com/anki/cozmo-python-sdk/tree/master/examples Cozmo SDK examples] in GitHub.
+
+[https://github.com/cozplay/cozplay-demos cozplay-demos] GitHub repository from Team Cozplay.
