@@ -10,5 +10,13 @@ From within [[simple_cli tool|simple_cli]] type "viewer(robot)" to start the wor
 |a||Translate gazepoint left
 |-
 |d||Translate gazepoint right
+|-
+|w||Translate gazepoint forward
+|-
+|s||Translate gazepoint backward
+|-
+|<||Zoom in
+|-
+|>||Zoom out
 |}
 
