@@ -31,17 +31,19 @@ Unlike in Python, the argument list for a transition is optional. If there are n
 {|
 !Shorthand!!Long Form!!Description
 |-
-|N||NullTrans|Fires immediately.
+|N||NullTrans||Fires immediately.
 |-
-|C||CompetionTrans|Fires when all source nodes have completed.
+|C||CompetionTrans||Fires when all source nodes have completed.
 |-
 |C(''n'')||CompetionTrans(''n'')||Fires when at least ''n'' of the source nodes have completed.
 |-
 |T(''secs'')||TimerTrans(''secs'')||Fires after the specified number of seconds.
 |-
 |S||SuccessTrans||Fires when all source nodes have posted a SuccessEvent. S(''n'') requires only ''n'' nodes to have succeeded.
-|-|F||FailureTrans||Fires when all source nodes have posted a FailureEvent. F(''n'') requires only ''n'' nodes to have failed.
+|-
+|F||FailureTrans||Fires when all source nodes have posted a FailureEvent. F(''n'') requires only ''n'' nodes to have failed.
 |}
+
 ===Chaining===
 Node and transition definitions can be chained together to form linear sequences.
 : '''Example:'''
