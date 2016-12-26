@@ -4,9 +4,17 @@
 
 [[world_viewer tool]]
 
+[[event_monitor tool]]
+
 [[state machine shorthand]]
 
 [[cozmo_fsm package]]
+
+[[StateNode class]]
+
+[[Transition class]]
+
+[[Event class]]
 
 [[the charger]]
 
