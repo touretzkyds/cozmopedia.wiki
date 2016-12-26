@@ -2,4 +2,4 @@ Some preliminary information on multi-robot operation:
 
 * [https://github.com/anki/cozmo-python-sdk/tree/master/examples/multi_robot multi_robot] folder in the Cozmo SDK examples collection.
 
-* [https://github.com/cozplay/cozplay-demos/tree/master/horseshoe Horseshoe demo] from Team Cozplay, discussed in [https://forums.anki.com/t/horseshoe-a-multi-cozmo-board-game-cozplay-14/2904 this] Cozmo SDK Forums post.
+* [https://forums.anki.com/t/horseshoe-a-multi-cozmo-board-game-cozplay-14/2904 Horseshoe demo] from Team Cozplay. Source code is [https://github.com/cozplay/cozplay-demos/tree/master/horseshoe here].
