@@ -6,7 +6,7 @@ StateNode provides six methods that users can override:
 : 
 
 '''def''' &#95;_init&#95;_(self):
-: Initialization method. Be sure to include a call to super().__init__() as part of your __init__ method.
+: Initialization method. Be sure to include a call to super().&#95;_init&#95;_() as part of your &#95;_init&#95;_ method.
 
 '''def''' start(self, event=None):
 : This defines the action that should be taken when the node is activated. Be sure to include a call to super().start(event) as part of your start method.
