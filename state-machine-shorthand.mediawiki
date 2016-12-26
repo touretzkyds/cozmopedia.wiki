@@ -31,4 +31,4 @@ Unlike in Python, the argument list for a transition is optional. If there are n
 ===Chaining===
 Node and transition definitions can be chained together to form linear sequences.
 : '''Example:'''
-:: start: Say("Do") =C=> Say("Re") =C=> Say("Mi") =T(10)=> Forward(200) =C=> Turn(180) =C=> start
+:: start: Say("Do") =C=> Say("Re") =C=> Say("Mi") =T(10)=> <br/>Forward(200) =C=> Turn(180) =C=> start
