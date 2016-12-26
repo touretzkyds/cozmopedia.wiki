@@ -33,15 +33,15 @@ Unlike in Python, the argument list for a transition is optional. If there are n
 |-
 |N||NullTrans||Fires immediately.
 |-
-|C||CompetionTrans||Fires when all source nodes have completed.
-|-
-|C(''n'')||CompetionTrans(''n'')||Fires when at least ''n'' of the source nodes have completed.
-|-
 |T(''secs'')||TimerTrans(''secs'')||Fires after the specified number of seconds.
 |-
-|S||SuccessTrans||Fires when all source nodes have posted a SuccessEvent. S(''n'') requires only ''n'' nodes to have succeeded.
+|C or C(''n'')||CompetionTrans||Fires when all (or at least ''n'') source nodes have completed.
 |-
-|F||FailureTrans||Fires when all source nodes have posted a FailureEvent. F(''n'') requires only ''n'' nodes to have failed.
+|S or S(''n'')||SuccessTrans||Fires when all (or at least ''n'') source nodes have posted a SuccessEvent.
+|-
+|F or F(''n'')||FailureTrans||Fires when all (or at least ''n'') source nodes have posted a FailureEvent.
+|-
+|Tap or Tap(''cube'')||TapTrans||Fires when any cube (or a specific cube, e.g., cube1) is tapped.
 |}
 
 ===Chaining===
