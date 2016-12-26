@@ -1,4 +1,4 @@
-# Welcome to the Cozmopedia wiki!
+Welcome to the Cozmopedia wiki!
 
 [[simple_cli tool]]
 
