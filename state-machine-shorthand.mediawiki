@@ -41,9 +41,8 @@ Normally each transition has one source node and one destination node, but it's 
 
 ===Setting Up A State Machine===
 To create a state machine you define a node class for the parent (must be a subclass of [[StateNode]]), and then instantiate its nodes as children. The special syntax $setup{...} designates that state machine shorthand is being used and needs to be translated to Python code. For example:
- ```python
+```python
  def Greet(StateNode):
      $setup {
          Say("hello world") =C=> StateNode =T(5)=> Say("Bye-bye now.")
-     }
- ```
+     }```
