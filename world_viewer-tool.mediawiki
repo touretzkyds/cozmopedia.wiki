@@ -5,6 +5,15 @@ The world_viewer tool displays a real-time 3D representation of Cozmo's world ba
 ===Invoking the world_viewer===
 From within [[simple_cli tool|simple_cli]] type "viewer(robot)" to start the world_viewer.
 
+===Display Conventions===
+Cubes are displayed with unique colors: cube1 (the "paperclip") is red, cube2 (the "anglepoise lamp") is green, and cube3 (the "deli slicer") is blue.
+
+When a cube or charger is visible, it is displayed in bright colors with white edges. When it is not presently visible but its pose is still valid, it is dimmed and has black edges.. When the pose is invalid because the robot has been picked up and put down and it has not yet seen the object again, the object is displayed as a wireframe.
+
+The robot is normally displayed dimmed; it is highlighted whenever it's charging.
+
+Coordinate axes: x (forward) is red, y (left) is green, and z (up) is blue.
+
 ===Keyboard Commands===
 {|
 !Key!!Function
