@@ -5,7 +5,7 @@ StateNode is the base class for all state machine nodes. cozmo_fsm provides a co
 StateNode provides six methods that users can override:
 : 
 
-'''def''' <nowiki>_</nowiki><nowiki>_</nowiki>init<nowiki>_</nowiki><nowiki>_</nowiki>(self):
+'''def''' &#95;_init&#95;(self):
 : Initialization method. Be sure to include a call to super().__init__() as part of your __init__ method.
 
 '''def''' start(self, event=None):
