@@ -4,7 +4,7 @@
 Node classes must be subclasses of [[StateNode]]. The syntax for constructing a node instance is:
 :: ''label'': NodeClass(''arguments'')
 
-The label is optional, but a node must have a label for a transition to refer to it explicitly. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
+The label is optional, but can be useful when tracing a state machine with lots of similar nodes. The colon indicates that this a label definition rather than a reference to a label defined elsewhere. A node must have a label for a transition to refer to it explicitly. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
 
 : '''Examples:'''
 :: greet: Say("Hello world")
@@ -17,7 +17,7 @@ Transition classes must be subclasses of [[Transition]]. The syntax ofr construc
 
 The source and destination must be a node definition, a node label, or a list of node labels.
 
-The transition label is optional and usually omitted. If omitted, a label will be automatically generated based on the transition class name. Labels must be unique within a state machine and must be legal Python variable names.
+The transition label is optional and usually omitted, but is useful when tracing a state machine with lots of similar transitions. If omitted, a label will be automatically generated based on the transition class name. Labels must be unique within a state machine and must be legal Python variable names.
 
 The type can be either a full class name or an abbreviation. Abbreviations are defined for the most common transition types as indicated in the table below.
 
@@ -31,4 +31,19 @@ Unlike in Python, the argument list for a transition is optional. If there are n
 ===Chaining===
 Node and transition definitions can be chained together to form linear sequences.
 : '''Example:'''
-:: start: Say("Do") =C=> Say("Re") =C=> Say("Mi") =T(10)=> <br/>Forward(200) =C=> Turn(180) =C=> start
+:: start: Say("Foo") =T(10)=> Forward(200) =C=> Turn(180) =C=> start
+
+===Multiple Sources and/or Destinations===
+Normally each transition has one source node and one destination node, but it's possible to have multiple sources and/or multiple destinations. In that case the nodes must be defined elsewhere, and the transition is preceded or followed by a ''list'' of node labels enclosed in braces.
+: '''Examples:'''
+:: launch: StateNode =N=> {parallel_action_1, parallel_action_2}
+:: {sing, dance} =C(1)=> think
+
+===Setting Up A State Machine===
+To create a state machine you define a node class for the parent (must be a subclass of [[StateNode]]), and then instantiate its nodes as children. The special syntax $setup{...} designates that state machine shorthand is being used and needs to be translated to Python code. For example:
+ ```python
+ def Greet(StateNode):
+     $setup {
+         Say("hello world") =C=> StateNode =T(5)=> Say("Bye-bye now.")
+     }
+ ```
