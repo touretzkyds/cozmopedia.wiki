@@ -1,5 +1,13 @@
 =Welcome to the Cozmopedia wiki!=
 
+===Cozmo Hardware and SDK Concepts===
+
+[[light cubes]]
+
+[[colors and lights]]
+
+[[the charger]]
+
 ===Tools===
 
 [[simple_cli tool]]
@@ -10,13 +18,6 @@
 
 [[genfsm tool]]
 
-===Cozmo Hardware and SDK Concepts===
-
-[[the charger]]
-
-[[light cubes]]
-
-[[colors and lights]]
 
 ===State Machines===
 
