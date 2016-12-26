@@ -23,7 +23,7 @@ StateNode provides six methods that users can override:
 '''def''' setup(self):
 : Method used to construct a child state machine for whom this node will be the parent. The setup method is normally generated automatically by [[genfsm tool|genfsm]] when you write a state machine in the shorthand notation.
 
-=== Other Methods ===
+=== Setup Methods ===
 : 
 
 set_polling_interval(''interval'')
