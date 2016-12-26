@@ -4,7 +4,7 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 * From the shell, type "simple_cli" to start Python and connect to the robot. Note: cozmo-tools must be on your search path.
 * Type "simple_cli VIEWER" to start the SDK's camera viewer (tkviewer) along with the robot connection.
 
-== simple_cli Commands ==
+=== simple_cli Commands ===
 ; exit
 ::: Quit all the running activities.
 
@@ -20,15 +20,15 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 ; runfsm(module_name)
 ::: Import or reload a state machine module and run the state machine. The state machine class name must match the module name.)
 
-; tracefsm([trace_level])
-:::Sets the FSM trace level, from 0 to 9. With no argument, returns the current trace level.
+; tracefsm(trace_level=None)
+:::Sets the FSM trace level, from 0 to 9. With no argument, tracefsm() returns the current trace level.
 :::: 0 : No tracing.
 :::: 1 : State node start.
 :::: 2 : State node start and stop.
 :::: 3 : Transition firing.
 :::: 4 : Transition start and stop.
 :::: 5 : Event listener invocation.
-:::: 6 : Polling.
+:::: 6 : Polling of state nodes or transitions.
 :::: 7 : Await satisfied.
 :::: 8 : Event posting.
 :::: 9 : Task cancellation.
