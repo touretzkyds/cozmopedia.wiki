@@ -10,7 +10,10 @@ simple_cli cannot fully replicate the functionality of the regular Python CLI. I
 
 === simple_cli Commands ===
 ; exit
-::: Quit all the running activities.
+::: Quit all running activities (e.g., world viewer) and exit simple_cli.
+
+; ^C (control-C)
+::: Interrupt any executing expression, and also stop the currently running state machine, if any.
 
 ; monitor(robot, event=None)
 ::: Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
@@ -19,7 +22,7 @@ simple_cli cannot fully replicate the functionality of the regular Python CLI. I
 ::: Turn off monitoring of a specific SDK event type, or all events.
 
 ; viewer(robot)
-::: Start a 3D real-time model of the World around Cozmo. See the world_viewer documentation for a list of commands.
+::: Start a 3D real-time model of the World around Cozmo. See the [[world_viewer tool]] documentation for a list of commands.
 
 ; runfsm(module_name)
 ::: Import or reload a state machine module and run the state machine. The state machine class name must match the module name.)
