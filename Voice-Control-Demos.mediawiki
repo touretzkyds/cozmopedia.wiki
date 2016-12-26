@@ -1,6 +1,6 @@
 Cozmo has no microphone, so voice recognition must be done through the computer running the SDK. Lots of people are experimenting with solutions. Below is a preliminary list.
 
-* [https://github.com/rizal72/Cozmo-Voice-Commands Cozmo Voice Commands] repository on GitHub.
+* [https://github.com/rizal72/Cozmo-Voice-Commands Cozmo Voice Commands] (CvC) repository on GitHub.
 
 * [https://forums.anki.com/t/controlling-cozmo-with-alexa/1182/6 Controlling Cozmo with Alexa] post on Cozmo SDK Forum.
 
@@ -11,3 +11,5 @@ Cozmo has no microphone, so voice recognition must be done through the computer 
 ===Resources===
 
 * [https://pypi.python.org/pypi/SpeechRecognition/ SpeechRecognition] package for Python.
+
+* [https://pypi.python.org/pypi/PyAudio PyAudio] audio i/o package for Python.
