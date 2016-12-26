@@ -1,0 +1,14 @@
+genfsm is a tool that translates Python files containing state machines written in [[state machine shorthand]] into pure Python code. The input file normally has extension .fsm and the output file has extension .py, although this is not required. genfsm is part of the [https://www.github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub respository, which also includes the [[cozmo_fsm package]].
+
+===Invoking genfsm===
+Typically genfsm is called by passing it an input file and letting it generate the output file name by changing the extension from .fsm to .py:
+ $ genfsm MyThing.fsm
+ Wrote generated code to MyThing.py.
+
+If a different output file name is desired, it can be specified as the second argument.
+
+A first argument of "-" tells genfsm to read from stdin (standard input).
+
+A second argument of "-" tells genfsm to write to stdout (standard output).
+
+Error messages are written to stderr.
