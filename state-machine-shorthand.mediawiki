@@ -4,7 +4,7 @@
 Node classes must be subclasses of [[StateNode]]. The syntax for constructing a node instance is:
 :: ''label'': NodeClass(''arguments'')
 
-The label is optional. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
+The label is optional, but a node must have a label for a transition to refer to it explicitly. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
 
 : '''Examples:'''
 :: greet: Say("Hello world")
@@ -13,16 +13,22 @@ The label is optional. If omitted, a label will be automatically generated based
 
 ===Transition Notation===
 Transition classes must be subclasses of [[Transition]]. The syntax ofr constructing a transition instance is:
-:: =''label'': type(''arguments'')=>
+:: ''source'' =''label'': type(''arguments'')=> ''destination''
 
-The label is optional. If omitted, a label will be automatically generated based on the transition class name. Labels must be unique within a state machine and must be legal Python variable names.
+The source and destination must be a node definition, a node label, or a list of node labels.
+
+The transition label is optional and usually omitted. If omitted, a label will be automatically generated based on the transition class name. Labels must be unique within a state machine and must be legal Python variable names.
 
 The type can be either a full class name or an abbreviation. Abbreviations are defined for the most common transition types as indicated in the table below.
 
 Unlike in Python, the argument list for a transition is optional. If there are no arguments, it is legal to write just the transition class name with no following parentheses.
 
-: '''Examples:'''
+: '''Examples (omitting the source and destination):'''
 :: =C=>
-:: =C(1)=>
-:: =MyTransition("spam")=>
+:: =T(5)=>
+:: =MyTransition("spam",42)=>
 
+===Chaining===
+Node and transition definitions can be chained together to form linear sequences.
+: '''Example:'''
+:: start: Say("Do") =C=> Say("Re") =C=> Say("Mi") =T(10)=> Forward(200) =C=> Turn(180) =C=> start
