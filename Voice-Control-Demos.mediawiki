@@ -1,3 +1,7 @@
 [https://github.com/rizal72/Cozmo-Voice-Commands Cozmo Voice Commands] repository on GitHub.
 
 [https://forums.anki.com/t/controlling-cozmo-with-alexa/1182/6 Controlling Cozmo with Alexa] post on Cozmo SDK Forum.
+
+[https://github.com/cozplay/cozplay-demos/blob/master/speech-recognition/speech_recogniton_cozmo.py Speech Recognition] demo from the [https://github.com/cozplay/cozplay-demos Cozplay] demo collection. Brief [https://forums.anki.com/t/speech-recognition-cozplay-04/2795 description] on the Cozmo SDK Forum.
+
+[https://pypi.python.org/pypi/SpeechRecognition/ SpeechRecognition] package for Python.
