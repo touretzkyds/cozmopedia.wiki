@@ -14,4 +14,4 @@ Cozmo has no microphone, so voice recognition must be done through the computer 
 
 * [https://pypi.python.org/pypi/PyAudio PyAudio] audio i/o package for Python.
 
-* [https://developer.amazon.com/public/community/post/Tx14R0IYYGH3SKT/Flask-Ask-A-New-Python-Framework-for-Rapid-Alexa-Skills-Kit-Development Flask-Ask] framework for Alexa.
+* [https://developer.amazon.com/public/community/post/Tx14R0IYYGH3SKT/Flask-Ask-A-New-Python-Framework-for-Rapid-Alexa-Skills-Kit-Development Flask-Ask] Python skill development framework for Alexa.
