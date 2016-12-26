@@ -1,0 +1,27 @@
+[[cozmo_fsm]] provides a state machine shorthand notation that makes it easy to construct well-formed state machines. Files written in this notation must be translated into Python files using the [[genfsm]] tool.
+
+===Node Notation===
+Node classes must be subclasses of [[StateNode]]. The syntax for constructing a node instance is:
+:: 'label': NodeClass('arguments')
+
+The 'label' is optional. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
+
+'''Examples:'''
+:: greet: Say("Hello world")
+:: wait: StateNode()
+
+===Transition Notation===
+Transition classes must be subclasses of [[Transition]]. The syntax ofr constructing a transition instance is:
+:: ='label':type('arguments')=>
+
+The 'label' is optional. If omitted, a label will be automatically generated based on the transition class name. Labels must be unique within a state machine and must be legal Python variable names.
+
+The 'type' can be either a full class name or an abbreviation. Abbreviations are defined for the most common transition types as indicated in the table below.
+
+Unlike in Python, the argument list for a transition is optional. If there are no arguments, it is legal to write just the transition class name with no following parentheses.
+
+'''Examples:'''
+:: =C=>
+:: =C(1)=>
+:: =MyTransition("spam")=>
+
