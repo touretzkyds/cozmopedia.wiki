@@ -37,6 +37,10 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 ===OpenCV===
 
+[[Installing OpenCV]]
+
+[[Using OpenCV With Cozmo]
+
 ===Voice Control===
 
 [[Voice Control Demos]]
