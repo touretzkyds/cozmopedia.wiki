@@ -1,7 +1,7 @@
 [[cozmo_fsm]] provides a state machine shorthand notation that makes it easy to construct well-formed state machines. Files written in this notation must be translated into Python files using the [[genfsm]] tool.
 
 ===Node Notation===
-Node classes must be subclasses of [[StateNode]]. The syntax for constructing a node instance is:
+Node classes must be subclasses of [[StateNode class|StateNode]]. The syntax for constructing a node instance is:
 :: ''label'': NodeClass(''arguments'')
 
 The label is optional, but can be useful when tracing a state machine with lots of similar nodes. The colon indicates that this a label definition rather than a reference to a label defined elsewhere. A node must have a label for a transition to refer to it explicitly. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
@@ -56,7 +56,7 @@ Normally each transition has one source node and one destination node, but it's 
 :: {sing, dance} =C(1)=> think
 
 ===Setting Up A State Machine===
-To create a state machine you define a node class for the parent (must be a subclass of [[StateNode]]), and then instantiate its nodes as children. The special syntax $setup{...} indicates that state machine shorthand is being used and needs to be translated to Python code. For example:
+To create a state machine you define a node class for the parent (must be a subclass of [[StateNode class|StateNode]]), and then instantiate its nodes as children. The special syntax $setup{...} indicates that state machine shorthand is being used and needs to be translated to Python code. For example:
 ```python
  def Greet(StateNode):
      $setup {
