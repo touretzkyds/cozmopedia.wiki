@@ -1,9 +1,5 @@
 simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate Python expressions while maintaining an active connection to a robot. The CLI prompt string is "C> ".
 
-The variable '''ans''' is set to the result of evaluating the last expression.
-
-The variable '''running_fsm''' is set to the currently running state machine instantiated by runfsm.
-
 simple_cli provides command line editing and history similar to the regular Python CLI, but it cannot fully replicate the functionality of the regular Python CLI. In particular, it cannot evaluate '''def''' or '''class''' statements; these give a syntax error.
 
 === Invoking simple_cli ===
@@ -41,3 +37,11 @@ simple_cli provides command line editing and history similar to the regular Pyth
 :::: 7 : Await satisfied.
 :::: 8 : Event posting.
 :::: 9 : Task cancellation.
+
+===Special Variables===
+simple_cli provides several variables for user convenience.
+* SDK variables: '''robot''', '''charger''', '''light_cubes''', '''cube1''', '''cube2''', '''cube3'''
+
+* The variable '''ans''' is set to the result of evaluating the last expression.
+
+* The variable '''running_fsm''' is set to the currently running state machine instantiated by runfsm.
