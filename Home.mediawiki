@@ -10,6 +10,8 @@ Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon Unive
 
 [[the charger]]
 
+===Animations===
+
 ===The cozmo-tools Collection===
 Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
 
@@ -20,7 +22,6 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 [[event_monitor tool]]
 
 [[genfsm tool]]
-
 
 ===State Machines===
 
@@ -35,3 +36,7 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 [[Event class]]
 
 ===OpenCV===
+
+===Voice Control===
+
+===Demos===
