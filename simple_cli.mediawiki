@@ -13,7 +13,7 @@ simple_cli is a simple Command Line Interface (CLI) that allows you to evaluate 
 ; monitor(robot, [Event])
 ::: Monitor all SDK events in the dispatch table, or a specific type of SDK Event.
 
-; unmonitor(robot[, Event])
+; unmonitor(robot<nowiki>[, Event]</nowiki>)
 ::: Turn off monitoring.
 
 ; viewer(robot)
