@@ -28,6 +28,20 @@ Unlike in Python, the argument list for a transition is optional. If there are n
 :: =T(5)=>
 :: =mylabel:MyTransition("spam",42)=>
 
+{|
+!Shorthand!!Long Form!!Description
+|-
+|N||NullTrans|Fires immediately.
+|-
+|C||CompetionTrans|Fires when all source nodes have completed.
+|-
+|C(''n'')||CompetionTrans(''n'')||Fires when at least ''n'' of the source nodes have completed.
+|-
+|T(''secs'')||TimerTrans(''secs'')||Fires after the specified number of seconds.
+|-
+|S||SuccessTrans||Fires when all source nodes have posted a SuccessEvent. S(''n'') requires only ''n'' nodes to have succeeded.
+|-|F||FailureTrans||Fires when all source nodes have posted a FailureEvent. F(''n'') requires only ''n'' nodes to have failed.
+|}
 ===Chaining===
 Node and transition definitions can be chained together to form linear sequences.
 : '''Example:'''
@@ -40,7 +54,7 @@ Normally each transition has one source node and one destination node, but it's 
 :: {sing, dance} =C(1)=> think
 
 ===Setting Up A State Machine===
-To create a state machine you define a node class for the parent (must be a subclass of [[StateNode]]), and then instantiate its nodes as children. The special syntax $setup{...} designates that state machine shorthand is being used and needs to be translated to Python code. For example:
+To create a state machine you define a node class for the parent (must be a subclass of [[StateNode]]), and then instantiate its nodes as children. The special syntax $setup{...} indicates that state machine shorthand is being used and needs to be translated to Python code. For example:
 ```python
  def Greet(StateNode):
      $setup {
