@@ -6,7 +6,7 @@ Node classes must be subclasses of [[StateNode]]. The syntax for constructing a 
 
 The label is optional. If omitted, a label will be automatically generated based on the node class name. Labels must be unique within a state machine and must be legal Python variable names.
 
-*'''Examples:'''
+: '''Examples:'''
 :: greet: Say("Hello world")
 :: wait: StateNode()
 :: Forward(50)
@@ -21,7 +21,7 @@ The type can be either a full class name or an abbreviation. Abbreviations are d
 
 Unlike in Python, the argument list for a transition is optional. If there are no arguments, it is legal to write just the transition class name with no following parentheses.
 
-*'''Examples:'''
+: '''Examples:'''
 :: =C=>
 :: =C(1)=>
 :: =MyTransition("spam")=>
