@@ -24,9 +24,9 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 ===State Machines===
 
-[[state machine shorthand]]
-
 [[cozmo_fsm package]]
+
+[[state machine shorthand]]
 
 [[StateNode class]]
 
