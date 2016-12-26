@@ -1,0 +1,1 @@
+Low battery = battery voltage below 3.5 volts.
