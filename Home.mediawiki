@@ -10,7 +10,17 @@ Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon Unive
 
 [[the charger]]
 
-===Animations===
+===Animations, Triggers, and Behaviors===
+
+[[Animations]]
+
+===Math===
+
+[[Coordinate Systems]]
+
+[[Quaternions]]
+
+[[Homogeneous Coordinates]]
 
 ===The cozmo-tools Collection===
 Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
