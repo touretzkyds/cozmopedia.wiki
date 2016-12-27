@@ -45,7 +45,7 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 [[Event class]]
 
-===OpenCV===
+===Vision With OpenCV===
 
 [[Installing OpenCV]]
 
