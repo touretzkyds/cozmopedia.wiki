@@ -51,15 +51,15 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 [[Using OpenCV With Cozmo]]
 
-===Voice Control===
-
-[[Voice Control Demos]]
-
-==Graphics==
+===Graphics===
 
 [[Tkinter]]
 
 [[OpenGL]]
+
+===Voice Control===
+
+[[Voice Control Demos]]
 
 ===Multi-Robot Operation===
 
