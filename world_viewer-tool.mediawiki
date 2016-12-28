@@ -52,7 +52,7 @@ The gazepoint is displayed as a yellow dot. The view can be adjusted using keybo
 |-
 |z||Reset to initial view
 |-
-|v||Display current view parameters
+|v||Toggle printing of display parameters.
 |-
 |h||Print help
 |}
