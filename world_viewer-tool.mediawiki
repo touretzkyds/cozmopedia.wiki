@@ -1,6 +1,6 @@
 The world_viewer tool displays a real-time 3D representation of Cozmo's world based on the contents of robot.world. It is part of the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
 
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/world_viewer.png|500px]]
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/world_viewer2.png|500px]]
 
 ===Invoking the world_viewer===
 From within [[simple_cli tool|simple_cli]] type "viewer(robot)" to start the world_viewer.
