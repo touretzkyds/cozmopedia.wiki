@@ -2,4 +2,4 @@ Event is the base class for all state machine events. The [[cozmo_fsm package]] 
 
 The two event systems overlap in two areas: actions completing, and sensory events. A Cozmo action such as say_text will post an EvtActionCompleted event when the action ends, either successfully or not. A cozmo_fsm Say node will launch a say_text action, possibly restart it if the action fails due to a "robot busy" error, and eventualy post a cozmo_fsm CompletionEvent when the action succeeds and the state node completes.
 
-cozmo_fsm includes "event generators" that listen for SDK events and generate corresponding cozmo_fsm Events. At present only the TapEvent is supported, but more generators are planned.
+cozmo_fsm includes "event generators" that listen for SDK events and generate corresponding cozmo_fsm Events. At present TapEvent and FaceEvent are the two sensory events supported, but more generators are planned.
