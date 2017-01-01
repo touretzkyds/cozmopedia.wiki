@@ -1,13 +1,24 @@
 There are many graphics packages offered for Python. Many of these are broken or don't work in Python 3.5. OpenGL does work, and provides full 3D graphics capabilities.
 
 ==Installing Python OpenGL on Linux==
+You can install OpenGL and the Python bindings for it with just two shell commands:
  $ apt-get install freeglut3
  $ pip3 install PyOpenGL PyOpenGL-accelerator
 
+Your Python program should contain these lines:
+    from OpenGL.GLUT import *
+    from OpenGL.GL import *
+    from OpenGL.GLU import *
+
 ==OpenGL Tutorials==
-[http://www.opengl-tutorial.org/  OpenGL tutorial]
 
-[https://en.wikibooks.org/wiki/OpenGL_Programming OpenGL Programming book]
+* [https://en.wikibooks.org/wiki/OpenGL_Programming OpenGL Programming book]
+** A readable, fairly comprehensive introduction to OpenGL.
 
-[http://www.glprogramming.com/red/chapter01.html OpenGL Red Book]
+* [http://www.opengl-tutorial.org/  OpenGL tutorial]
+** The pulldown menus along the top of the page offer a variety of tutorials demonstrating how to accomplish basic or intermediate effects, from opening a window to texture mapping and 3D rotations.
+
+* [http://www.glprogramming.com/red/index.html OpenGL Programming Guide]
+** Known informally as "the red book", this guide to OpenGL version 1.1 is still a good introduction to modern OpenGL.
+
 
