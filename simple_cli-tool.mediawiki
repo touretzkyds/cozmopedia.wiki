@@ -30,7 +30,7 @@ simple_cli provides command line editing and history similar to the regular Pyth
 :::: '''show active''' - displays the current active nodes and transitions.
 
 ; tracefsm(trace_level=None)
-:::Sets the FSM trace level, from 0 to 9. With no argument, tracefsm() returns the current trace level.
+:::Sets the FSM trace level, from 0 (no tracing) to 9 (maximum information). With no argument, tracefsm() returns the current trace level.
 :::: 0 : No tracing.
 :::: 1 : State node start.
 :::: 2 : State node start and stop.
