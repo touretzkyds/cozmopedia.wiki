@@ -1,5 +1,5 @@
 <h1>'''Welcome to the Cozmopedia wiki!'''
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/cozmopedia-logo.jpg|alt=Cozmopedia logo|50px|My Caption]]
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/cozmopedia-logo.jpg|alt=Cozmopedia logo|300px|My Caption]]
 </h1>
 
 Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon University. It is not affiliated with or authorized by Anki. Anki's official Cozmo web sites include [https://anki.com/en-us/cozmo Meet Cozmo], [https://developer.anki.com/en-us Cozmo SDK], and [https://forums.anki.com/ Cozmo SDK Forums].
