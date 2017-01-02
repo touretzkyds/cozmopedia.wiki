@@ -25,6 +25,10 @@ simple_cli provides command line editing and history similar to the regular Pyth
 ; runfsm(module_name)
 ::: Import or reload a state machine module and run the state machine. The state machine class name must match the module name.)
 
+; show ''arg''
+::: Display information about the currently running state machine. Currently supported commands are:
+:::: '''show active''' - displays the current active nodes and transitions.
+
 ; tracefsm(trace_level=None)
 :::Sets the FSM trace level, from 0 to 9. With no argument, tracefsm() returns the current trace level.
 :::: 0 : No tracing.
