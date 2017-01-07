@@ -1,0 +1,11 @@
+Tkinter is Python's interface to the Tcl/Tk GUI system.
+
+Anki chose Tkinter to provide their camera viewer because "it seems to be the only Python UI option that works easily (without forcing a lot of complex installation steps) across Windows, macOS and Linux" ([https://forums.anki.com/t/unable-to-install-sdk-on-ipad-air-running-ios-10-1-1/2331/6?u=dst cite]).
+
+===Tkinter Resources===
+
+[http://thinkingtkinter.sourceforge.net/ Thinking in Tkinter] by Stephen Ferg offers a good tutorial.
+
+[http://tkinter.unpythonic.net/wiki/ Tkinter wiki] is a reference resource.
+
+[https://wiki.python.org/moin/TkInter Tkinter page] at the Python.org wiki has lots of links to tutorials and other resources.
