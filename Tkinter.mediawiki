@@ -1,6 +1,14 @@
-Tkinter is Python's interface to the Tcl/Tk GUI system.
+Tkinter is Python's interface to the Tcl/Tk GUI system. Note that for python3 the package name is "tkinter", not "Tkinter".
 
 Anki chose Tkinter to provide their camera viewer because "it seems to be the only Python UI option that works easily (without forcing a lot of complex installation steps) across Windows, macOS and Linux" ([https://forums.anki.com/t/unable-to-install-sdk-on-ipad-air-running-ios-10-1-1/2331/6?u=dst cite]).
+
+===Installing Tkinter===
+
+To install Tkinter on Ubuntu, do:
+ $ apt-get install python3-tk
+
+To use the package, include the following in your Python code:
+ import tkinter as tk
 
 ===Tkinter Resources===
 
