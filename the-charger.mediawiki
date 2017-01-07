@@ -8,7 +8,7 @@ The lights flash green in a 1-2-3 sequence when a robot is paired with the charg
 In free-play mode, but not in SDK mode, the flights flash blue when Cozmo sees the charger.
 
 ===Setting the Lights===
-The charger lights 1-3 can be set using the same method as the cube lights, but as of December 2016 Anki is not advertising this functionality because of a bug that can interferes with proper resetting of the light state. See this [https://forums.anki.com/t/5-or-more-questions-about-the-charger/3816/2?u=dst|forum post] by Mark Wesley.
+The charger lights 1-3 can be set using the same method as the cube lights, but as of December 2016 Anki is not advertising this functionality because of a bug that can interferes with proper resetting of the light state. See this [https://forums.anki.com/t/5-or-more-questions-about-the-charger/3816/2?u=dst forum post] by Mark Wesley.
 
 ===Charger Icon===
 
