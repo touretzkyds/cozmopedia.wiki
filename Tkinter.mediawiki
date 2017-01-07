@@ -1,6 +1,8 @@
-Tkinter is Python's interface to the Tcl/Tk GUI toolkit. Note that for Python 3 the package name is "tkinter", not "Tkinter" as it was in Python 2. Cozmo requires Python 3.
+Tkinter is Python's interface to the Tcl/Tk GUI toolkit. Note that in Python 3 the package name is "tkinter", not "Tkinter" as it was in Python 2. Cozmo requires Python 3.
 
 Anki chose Tkinter to provide their camera viewer because "it seems to be the only Python UI option that works easily (without forcing a lot of complex installation steps) across Windows, macOS and Linux" ([https://forums.anki.com/t/unable-to-install-sdk-on-ipad-air-running-ios-10-1-1/2331/6?u=dst cite]).
+
+Unfortunately, Tkinter is somewhat broken on the Mac and doesn't play nicely with the simple_cli or world_viewer tools, although simple_cli is still usable.
 
 ===Installing Tkinter===
 
