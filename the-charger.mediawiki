@@ -1,3 +1,5 @@
+===Introduction===
+
 Cozmo's charger is an intelligent device that communicates with the robot via bluetooth, just like the light cubes. When the Cozmo SDK starts up, it finds the closest charger and creates a cozmo Charger object to represent it. This object is included in robot.world._objects.
 
 ===Charger Lights===
