@@ -69,4 +69,6 @@ Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[E
 
 ===Other Resources===
 
+[[Programming Frameworks for Cozmo]] (ROS, Scratch, etc.)
+
 [[Demo Collections]]
