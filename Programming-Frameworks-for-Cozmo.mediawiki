@@ -1,0 +1,7 @@
+Scratch extension for Cozmo:
+* [https://github.com/madfrog54321/ScratchCozmoSDK GitHub repository]
+* [https://forums.anki.com/t/scratch-extension-for-cozmo/4642 Forum post]
+
+ROS driver for Cozmo:
+* [https://github.com/OTL/cozmo_driver GitHub repository]
+* [https://forums.anki.com/t/cozmo-ros-driver/4573 Forum post]
