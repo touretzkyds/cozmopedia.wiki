@@ -42,6 +42,9 @@ simple_cli provides command line editing and history similar to the regular Pyth
 :::: 8 : Event posting.
 :::: 9 : Task cancellation.
 
+; !''cmd''
+::: Execute ''cmd'' in the shell and print the results.
+
 ===Special Variables===
 simple_cli provides several variables for user convenience.
 * SDK objects: '''robot''', '''world''', '''charger''', '''light_cubes''', '''cube1''', '''cube2''', '''cube3'''.
