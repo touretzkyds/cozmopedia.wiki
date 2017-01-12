@@ -1,3 +1,7 @@
+=== Cozmo Tools and Finite State Machine Formalism ===
+* [https://github.com/touretzkyds/cozmo-tools GitHub respository]
+* Forum posts: [https://forums.anki.com/t/a-finite-state-machine-package-for-cozmo/3035 cozmo_fsm], [https://forums.anki.com/t/state-machines-without-tears-announcing-genfsm/3221 genfsm]
+
 ===Cozmo extension for Scratch===
 * [https://github.com/madfrog54321/ScratchCozmoSDK GitHub repository]
 * [https://forums.anki.com/t/scratch-extension-for-cozmo/4642 Forum post]
@@ -5,3 +9,7 @@
 ===Cozmo driver for ROS===
 * [https://github.com/OTL/cozmo_driver GitHub repository]
 * [https://forums.anki.com/t/cozmo-ros-driver/4573 Forum post]
+
+===.NET/Android API Port===
+* [https://github.com/blicht10069/Cozmo/tree/Published GitHub repository]
+* [https://forums.anki.com/t/net-android-api-port/4373 Forum post]
