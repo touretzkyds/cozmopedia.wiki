@@ -7,7 +7,7 @@ The Cozmo software architecture has 7 independent action tracks ([https://forums
 * EVENT (ignore for now)
 * BACKPACK_LIGHTS
 * AUDIO (robot speech and sound effects)
-
+<p/>
 
 Each track can perform only one action at a time. If a new action is attempted before the current action has completed, the new action fails with a "tracks locked" failure code.
 
