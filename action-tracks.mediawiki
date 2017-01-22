@@ -2,9 +2,9 @@ The Cozmo software architecture has 7 independent action tracks ([https://forums
 
 * HEAD raise/lower
 * LIFT raise/lower
-* BODY (the wheels/treads)
+* BODY (the wheels/treads; used for driving and turning)
 * FACE_IMAGE (the OLED display)
-* EVENT (ignore for now)
+* EVENT (Anki says "ignore for now")
 * BACKPACK_LIGHTS
 * AUDIO (robot speech and sound effects)
 <p/>
