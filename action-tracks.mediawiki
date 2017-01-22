@@ -1,7 +1,7 @@
 The Cozmo software architecture has 7 independent action tracks ([https://forums.anki.com/t/what-are-the-available-action-tracks/3285/3 source]):
 
-* HEAD
-* LIFT
+* HEAD raise/lower
+* LIFT raise/lower
 * BODY (the wheels/treads)
 * FACE_IMAGE (the OLED display)
 * EVENT (ignore for now)
@@ -11,3 +11,4 @@ The Cozmo software architecture has 7 independent action tracks ([https://forums
 
 Each track can perform only one action at a time. If a new action is attempted before the current action has completed, the new action fails with a "tracks locked" failure code.
 
+By default the SDK only executes one action at a time, which would prevent Cozmo from, say, talking and driving simultaneously. But adding an in_parallel=True argument to each action call allows actions to be performed in parallel provided that they use different tracks.
