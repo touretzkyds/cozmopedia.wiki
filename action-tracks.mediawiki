@@ -1,0 +1,12 @@
+The Cozmo software architecture has 7 independent action tracks ([https://forums.anki.com/t/what-are-the-available-action-tracks/3285/3 source]):
+
+* HEAD
+* LIFT
+* BODY (the wheels/treads)
+* FACE_IMAGE (the OLED display)
+* EVENT (ignore for now)
+* BACKPACK_LIGHTS
+* AUDIO (robot speech and sound effects)
+
+Each track can perform only one action at a time. If a new action is attempted before the current action has completed, the new action fails with a "tracks locked" failure code.
+
