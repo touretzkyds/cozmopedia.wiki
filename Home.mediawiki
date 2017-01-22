@@ -16,17 +16,9 @@ Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon Unive
 
 [[the charger]]
 
-===Animations, Triggers, and Behaviors===
+===Cozmo Software Architecture===
 
 [[Animations]]
-
-===Math===
-
-[[Coordinate Systems]]
-
-[[Quaternions]]
-
-[[Homogeneous Coordinates]]
 
 ===The cozmo-tools Collection===
 Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
@@ -72,3 +64,11 @@ Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[E
 [[Programming Frameworks for Cozmo]] (ROS, Scratch, etc.)
 
 [[Demo Collections]]
+
+===Math===
+
+[[Coordinate Systems]]
+
+[[Quaternions]]
+
+[[Homogeneous Coordinates]]
