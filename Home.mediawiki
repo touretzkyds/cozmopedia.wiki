@@ -17,8 +17,9 @@ Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon Unive
 [[the charger]]
 
 ===Cozmo Software Architecture===
+[[action tracks]]
 
-[[Animations]]
+[[Animations, Triggers, and Behaviors]]
 
 ===The cozmo-tools Collection===
 Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
