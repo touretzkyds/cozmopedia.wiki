@@ -16,6 +16,8 @@ Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon Unive
 
 [[the charger]]
 
+[[adb]] (Android Debug Bridge)
+
 ===Cozmo Software Architecture===
 [[action tracks]]
 
