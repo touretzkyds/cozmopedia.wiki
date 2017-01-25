@@ -5,6 +5,6 @@ Do <code>adb devices</code> to verify that Linux can see the phone/tablet.
 
 If a device is shown but instead of a serial number it says "Unauthorized", you need to turn on debugging on the phone/tablet. This can be done via the Settings menu, under Device Options.
 
-If no device is shown, you may need to restart the adb server. Do this:
-    adb kill-server
-    adb usb
+If no device is shown, you may need to restart the adb server. Do this in a shell:
+    $ adb kill-server
+    $ adb usb
