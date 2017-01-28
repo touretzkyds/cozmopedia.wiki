@@ -21,13 +21,7 @@ Cozmopedia is not affiliated with or authorized by Anki. Anki's official Cozmo w
 ===The cozmo-tools Collection===
 Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
 
-[[simple_cli tool]]
-
-[[world_viewer tool]]
-
-[[event_monitor tool]]
-
-[[genfsm tool]]
+[[simple_cli tool]]; [[world_viewer tool]]; [[event_monitor tool]]; [[genfsm tool]]
 
 ===Finite State Machines===
 
@@ -45,9 +39,7 @@ Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[E
 
 ===Graphics===
 
-[[Tkinter]]
-
-[[OpenGL]]
+[[Tkinter]]; [[OpenGL]]
 
 ===Voice Control===
 
@@ -65,8 +57,4 @@ Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[E
 
 ===Math===
 
-[[Coordinate Systems]]
-
-[[Quaternions]]
-
-[[Homogeneous Coordinates]]
+[[Coordinate Systems]]; [[Quaternions]]; [[Homogeneous Coordinates]]
