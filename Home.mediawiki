@@ -2,7 +2,9 @@
 
 <img src="https://github.com/touretzkyds/cozmopedia/blob/master/img/cozmopedia-logo-small.jpg" width="100" align="right">
 
-Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon University. It is not affiliated with or authorized by Anki. Anki's official Cozmo web sites include [https://anki.com/en-us/cozmo Meet Cozmo], [https://developer.anki.com/en-us Cozmo SDK], and [https://forums.anki.com/ Cozmo SDK Forums].
+Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon University.
+
+Cozmopedia is not affiliated with or authorized by Anki. Anki's official Cozmo web sites include [https://anki.com/en-us/cozmo Meet Cozmo], [https://developer.anki.com/en-us Cozmo SDK], and [https://forums.anki.com/ Cozmo SDK Forums].
 
 ===Education Resources===
 [[Ten Big Ideas in Robotics]]
