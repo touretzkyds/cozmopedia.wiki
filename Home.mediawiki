@@ -14,7 +14,9 @@ Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon Unive
 
 [[colors and lights]]
 
-[[the charger]]
+[[charger]]
+
+[[camera]]
 
 [[adb]] (Android Debug Bridge)
 
