@@ -1,4 +1,4 @@
 Cozmo's camera currently provides 320 x 200 grayscale images. The camera resolution is reportedly 640 x 480 but the firmware only supports the lower resolution for now. Also, the camera sees color but the firmware only transmits grayscale to reduce the bandwidth required. Color images may be made available in the future.
 
-The camera has a roughly 60 degree field of view and 290 mm focal length. However, Anki says that individual robots differ ([https://forums.anki.com/t/what-is-cozmos-camera-fov/5160/2 source]), and so these values are measured at the factory for each robot. The API currently does not disclose them, but that may change.
+The camera has a roughly 60 degree field of view and 290 mm focal length. However, Anki says that individual robots differ ([https://forums.anki.com/t/what-is-cozmos-camera-fov/5160/2 source]), and so these parameters are measured at the factory for each robot. The API currently does not disclose these values, but that may change.
 
