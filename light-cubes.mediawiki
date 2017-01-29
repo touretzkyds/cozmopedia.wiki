@@ -1,0 +1,4 @@
+This article is a stub; it will be filled in later.
+
+light cube low battery sequence: red, then green, then blue, then N lights where N is the cube number.
+source: https://forums.anki.com/t/blinking-cube-while-no-script-is-running/5289
