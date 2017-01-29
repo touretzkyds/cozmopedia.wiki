@@ -1,0 +1,3 @@
+You can explore Cozmo's animations, triggers, and behaviors using the [https://github.com/GrinningHermit/Cozmo-Animation-Explorer Cozmo Animation Explorer] available on GitHub.
+
+More info to come...
