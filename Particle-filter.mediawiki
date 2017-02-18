@@ -26,3 +26,13 @@ However, once the robot moves, each particle's heading affects its predictions a
 When both landmarks 2 and 3 are visible it is possible to narrow down the robot's pose more effectively, but as long as we assume that perception is omnidirectional we still have no heading information:
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm-2and3-visible.png]]
+
+Again, motion provides additional constraints that can lead to a good localization with two landmarks:
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm23-1click.png]]
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm23-final.png]]
+
+Similar demonstrations can be made for the bearing-only sensor model. When distance information isn't available we cannot narrow down the robot's position using a single landmark, but with the additional information provided by motion we can force each particle's heading to be consistent with its location.
+
+With the combined distance and bearing model we can get good position and heading estimates with just a little bit of motion.
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/combined.png]]
