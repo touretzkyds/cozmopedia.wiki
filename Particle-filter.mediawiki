@@ -3,3 +3,8 @@ The cozmo_tools package includes a particle filter for localization. ArUco marke
 The file cozmo_fsm/examples/PF_Aruco.py provides a runnable demo of the particle filter using four landmarks arranged as shown in the figure below:
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/coz-and-markers2.jpg]]
+
+The particles start out with random locations and headings:
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/randomized.png]]
+
