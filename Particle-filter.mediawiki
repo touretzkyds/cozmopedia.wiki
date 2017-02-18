@@ -8,13 +8,13 @@ The particles start out with random locations and headings:
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/randomized.png]]
 
-There are three sensor models available: a distance-only model, a bearing-only model, and a combined distance and bearing model (the default). Let's consider the distance-only model first. When only landmark 3 is visible, repeated resampling results in the particles arranged on a ring at the perceived distance, with no information about heading (since we're assuming the robot's perception is omnidirectional). The robot's estimate location (blue triangle) is the weighted average of all the particles, and does not lie on the ring! Also its heading is random since we don't have enough information to determine heading.
-
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-visible.png]]
-
-If only landmark 2 is visible, as in the image below, we get a similar ring centered around that landmark. Again, there is no heading information:
+There are three sensor models available: a distance-only model, a bearing-only model, and a combined distance and bearing model (the default). Let's consider the distance-only model first. When only landmark 2 is visible, repeated resampling results in the particles arranged on a ring at the perceived distance, with no information about heading (since we're assuming the robot's perception is omnidirectional). The robot's estimate location (blue triangle) is the weighted average of all the particles, and does not lie on the ring! Also its heading is random since we don't have enough information to determine heading.
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm2-visible.png]]
+
+If only landmark 3 is visible, as in the image below, we get a similar ring centered around that landmark. Again, there is no heading information:
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-visible.png]]
 
 However, once the robot moves, each particle's heading affects its predictions about how the landmarks move. Particles with correct headings will make better predictions and thus be weighted more highly. After resampling, the particles will cluster more tightly around the correct location and correct heading value.
 
