@@ -37,5 +37,6 @@ With the combined distance and bearing model we can get tight position and headi
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/combined.png]]
 
+
 You can try these experiments yourself using this
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/FourTags.pdf|marker file]].
+[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/FourTags.pdf marker file].
