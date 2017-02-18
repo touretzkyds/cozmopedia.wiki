@@ -13,7 +13,7 @@ Cozmopedia is not affiliated with or authorized by Anki. Anki's official Cozmo w
 
 [[adb]] (Android Debug Bridge); [[camera]]; [[charger]]; [[colors and lights]]; [[light cubes]]
 
-===Cozmo Software Architecture===
+===Cozmo SDK Software Architecture===
 [[action tracks]]
 
 [[Animations, Triggers, and Behaviors]]
@@ -22,6 +22,8 @@ Cozmopedia is not affiliated with or authorized by Anki. Anki's official Cozmo w
 Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub repository.
 
 [[simple_cli tool]]; [[world_viewer tool]]; [[event_monitor tool]]; [[genfsm tool]]
+
+[[Particle filter]]
 
 ===Finite State Machines===
 
