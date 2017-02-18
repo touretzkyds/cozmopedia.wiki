@@ -23,6 +23,7 @@ When both landmarks 2 and 3 are visible it is possible to narrow down the robot'
 However, once the robot moves, each particle's heading affects its predictions about how the landmarks move. Particles with correct headings will make better predictions and thus be weighted more highly. After resampling, the particles will cluster more tightly around the correct location and correct heading value. In the images below you can see this effect as the robot moves forward, again looking at just one landmark.
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-0clicks.png]]
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-6clicks.png]]
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-9clicks.png]]
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-final.png]]
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-1click.png]]
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-4clicks.png]]
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-7clicks.png]]
+
