@@ -12,13 +12,9 @@ There are three sensor models available: a distance-only model, a bearing-only m
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-visible.png]]
 
-If only landmark 2 is visible we get a similar ring centered around that landmark:
+If only landmark 2 is visible we get a similar ring centered around that landmark. Again, there is no heading information:
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm2-visible.png]]
-
-When both landmarks 2 and 3 are visible it is possible to narrow down the robot's pose more effectively, but as long as we assume that perception is omnidirectional we still have no heading information:
-
-[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm-2and3-visible.png]]
 
 However, once the robot moves, each particle's heading affects its predictions about how the landmarks move. Particles with correct headings will make better predictions and thus be weighted more highly. After resampling, the particles will cluster more tightly around the correct location and correct heading value. In the images below you can see this effect as the robot moves forward, again looking at just one landmark.
 
@@ -27,3 +23,6 @@ However, once the robot moves, each particle's heading affects its predictions a
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-4clicks.png]]
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-7clicks.png]]
 
+When both landmarks 2 and 3 are visible it is possible to narrow down the robot's pose more effectively, but as long as we assume that perception is omnidirectional we still have no heading information:
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm-2and3-visible.png]]
