@@ -36,3 +36,6 @@ Similar demonstrations can be made for the bearing-only sensor model. When dista
 With the combined distance and bearing model we can get tight position and heading estimates using landmarks 2 and 3 with just a little bit of motion:
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/combined.png]]
+
+You can try these experiments yourself using this
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/FourTags.pdf marker file]].
