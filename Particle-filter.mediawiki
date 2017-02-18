@@ -8,3 +8,14 @@ The particles start out with random locations and headings:
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/randomized.png]]
 
+There are three sensor models available: a distance-only model, a bearing-only model, and a combined distance and bearing model. Let's consider the distance-only model first. When only landmark 3 is visible, repeated resampling results in the particles arranged on a ring at the perceived distance, with no information about heading (since we're assuming the robot's perception is omnidirectional).
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm3-visible.png]]
+
+If only landmark 2 is visible we get a similar ring centered around that landmark:
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm2-visible.png]]
+
+When both landmarks 2 and 3 are visible it is possible to narrow down the robot's pose more effectively:
+
+[[https://github.com/touretzkyds/cozmopedia/blob/master/img/particle-filter/lm-2and3-visible.png]]
