@@ -1,0 +1,4 @@
+The cozmo_tools package includes a particle filter for localization. ArUco markers serve as landmarks; support for cube landmarks is coming soon.
+
+The file cozmo_fsm/examples/PF_Aruco.py provides a runnable demo of the particle filter using four landmarks arranged as shown in the figure below:
+
