@@ -31,7 +31,7 @@ Available in the [https://github.com/touretzkyds/cozmo-tools cozmo-tools] GitHub
 
 [[state machine shorthand]] and the [[genfsm tool]]
 
-Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[Event class|Event]]
+Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[Event class|Event]],  [[StateMachineProgram class|StateMachineProgram]]
 
 ===Vision With OpenCV===
 
