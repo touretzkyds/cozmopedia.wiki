@@ -9,4 +9,4 @@ cozmo_fsm is evolving into an entire robot software architecture built on top of
 * setting up the kinematics engine to be used for navigation and manipulation planning
 <p/>
 
-See the source code in [https://github.com/touretzkyds/cozmo-tools/blob/master/cozmo_fsm/program.py|cozmo_fsm/program.py] for a list of keyword arguments, and the programs in cozmo_fsm/examples for examples of customization (e.g., PF_Aruco.py).
+See the source code in [https://github.com/touretzkyds/cozmo-tools/blob/master/cozmo_fsm/program.py cozmo_fsm/program.py] for a list of keyword arguments, and the programs in cozmo_fsm/examples for examples of customization (e.g., PF_Aruco.py).
