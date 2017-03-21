@@ -20,5 +20,5 @@ Cozmo has no microphone, so voice recognition must be done through the computer 
 
 SpeechRecognition requires pyaudio 0.2.9 or higher, which in turn requires portaudio. Therefore you need to first install portaudio with apt.
 
- sudo apt-get install portaudio19-dev
+ apt-get install portaudio19-dev
  pip3 install --upgrade SpeechRecognition pyaudio
