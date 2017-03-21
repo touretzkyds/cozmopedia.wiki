@@ -12,6 +12,13 @@ Cozmo has no microphone, so voice recognition must be done through the computer 
 
 * [https://pypi.python.org/pypi/SpeechRecognition/ SpeechRecognition] package for Python.
 
-* [https://pypi.python.org/pypi/PyAudio PyAudio] audio i/o package for Python.
+* [https://pypi.python.org/pypi/PyAudio PyAudio] audio i/o package for Python, required by SpeechRecognition
 
 * [https://developer.amazon.com/public/community/post/Tx14R0IYYGH3SKT/Flask-Ask-A-New-Python-Framework-for-Rapid-Alexa-Skills-Kit-Development Flask-Ask] Python skill development framework for Alexa.
+
+===Installing SpeechRecognition in Ubuntu 16.04===
+
+SpeechRecognition requires pyaudio 0.2.9 or higher, which in turn requires portaudio. Therefore you need to first install portaudio with apt.
+
+ sudo apt-get install portaudio19-dev
+ pip3 install --upgrade SpeechRecognition pyaudio
