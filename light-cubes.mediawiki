@@ -2,5 +2,7 @@ This article is a stub; it will be filled in later.
 
 [[https://github.com/touretzkyds/cozmopedia/blob/master/img/light-cube-markers.png|500px]]
 
-light cube low battery sequence: red, then green, then blue, then N lights where N is the cube number.
-source: https://forums.anki.com/t/blinking-cube-while-no-script-is-running/5289
+The light cubes will tell you when the battery gets low by blinking a special code. The low battery sequence is: red, then green, then blue, then N lights where N is the cube number.
+Source: https://forums.anki.com/t/blinking-cube-while-no-script-is-running/5289
+
+Anki considers a low battery to be 1.1 volts or lower. The cube will still function at 1.1 volts but one should consider replacing the battery soon.
