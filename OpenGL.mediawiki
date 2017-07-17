@@ -3,7 +3,7 @@ There are many graphics packages offered for Python. Many of these are broken or
 ==Installing Python OpenGL on Linux==
 You can install OpenGL and the Python bindings for it with just two shell commands:
  $ apt-get install freeglut3
- $ pip3 install PyOpenGL PyOpenGL-accelerator
+ $ pip3 install PyOpenGL PyOpenGL_accelerate
 
 Your Python program should contain these lines:
     from OpenGL.GLUT import *
