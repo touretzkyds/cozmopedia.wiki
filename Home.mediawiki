@@ -11,7 +11,7 @@ Cozmopedia is not affiliated with or authorized by Anki. Anki's official Cozmo w
 
 ===Cozmo Hardware and SDK Concepts===
 
-[[adb]] (Android Debug Bridge); [[camera]]; [[charger]]; [[colors and lights]]; [[light cubes]]
+[[adb]] (Android Debug Bridge); [[Fire tablet]]; [[camera]]; [[charger]]; [[colors and lights]]; [[light cubes]]
 
 ===Cozmo SDK Software Architecture===
 [[action tracks]]
