@@ -1,1 +1,1 @@
-* Yunjie Ke (2017) [https://github.com/touretzkyds/cozmopedia/wiki/papers/Yunjie-Ke-deepNN-2017.pdf Robot Pose Estimation Using YOLO].
+* Yunjie Ke (2017) [https://github.com/touretzkyds/cozmopedia/tree/master/papers/Yunjie-Ke-deepNN-2017.pdf Robot Pose Estimation Using YOLO].
