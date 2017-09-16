@@ -57,6 +57,8 @@ Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[E
 
 [[Demo Collections]]
 
+[[Research Papers]]
+
 ===Math===
 
 [[Coordinate Systems]]; [[Quaternions]]; [[Homogeneous Coordinates]]
