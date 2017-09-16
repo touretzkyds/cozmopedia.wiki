@@ -1,1 +1,1 @@
-Yunjie Ke (2017) Robot Pose Estimation Using YOLO.
+Yunjie Ke (2017) [[papers/Yunjie-Ke-deepNN-2017.pdf Robot Pose Estimation Using YOLO]].
