@@ -8,6 +8,6 @@ Unfortunately, Windows sometimes "loses" the Fire device drivers. This problem h
 3. Run the Fire_Devices ADB drivers.exe file to install the drivers.
 
 ### Fixing Flaky Behavior With a Hard Reset
-FireOS sometimes gets corrupted in ways that lead to strange behavior. One tablet started spontaneously waking up from sleep mode and displaying ads; another lost its ability to cummunicate via the USB cable.
+FireOS sometimes gets corrupted in ways that lead to strange behavior. One tablet started spontaneously waking up from sleep mode and displaying ads; another lost its ability to communicate via the USB cable.
 
 The solution to flaky behavior is to do a hard reset: hold down the power button for THIRTY SECONDS. Yes, that's a long time. Afterwards, power the tablet up again and the flakiness should be cured.
