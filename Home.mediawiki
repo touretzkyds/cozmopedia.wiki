@@ -57,7 +57,7 @@ Key classes: [[StateNode class|StateNode]], [[Transition class|Transition]], [[E
 
 [[Demo Collections]]
 
-[[Research Papers]]
+[[Research Papers and Conference Presentations]]
 
 ===Math===
 
