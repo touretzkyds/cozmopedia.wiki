@@ -1,5 +1,5 @@
 === By Anki ===
-* Molly Jameson and Daria Jerjomina (2017) [https://www.gdcvault.com/play/1024488/Cozmo-Animation-Pipeline-for-a Cozmo: Animation Pipeline for a Physical Robot]
+* Molly Jameson and Daria Jerjomina (2017) [https://www.gdcvault.com/play/1024488/Cozmo-Animation-Pipeline-for-a Cozmo: Animation Pipeline for a Physical Robot].
 * Andrew Stein (2017) [https://www.slideshare.net/embeddedvision/making-cozmo-see-a-presentation-from-anki Making Cozmo See].
 
 === By Others ===
