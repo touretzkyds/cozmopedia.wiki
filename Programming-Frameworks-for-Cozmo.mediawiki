@@ -3,7 +3,7 @@
 * Forum posts: [https://forums.anki.com/t/a-finite-state-machine-package-for-cozmo/3035 cozmo_fsm], [https://forums.anki.com/t/state-machines-without-tears-announcing-genfsm/3221 genfsm]
 
 === Calypso for Cozmo ===
-* Calypso is a pattern-matching rule-based language inspired by Kodu Game Lab. Tutorial information and demo videos are available at [https://Calypso.software Calypso.software]
+* Calypso is a pattern-matching rule-based language inspired by Kodu Game Lab, but tailored for robot programming. Tutorial information and demo videos are available at [https://Calypso.software Calypso.software]
 
 ===Cozmo extension for Scratch===
 * [https://github.com/madfrog54321/ScratchCozmoSDK GitHub repository]
