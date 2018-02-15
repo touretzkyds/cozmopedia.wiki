@@ -1,5 +1,7 @@
 Some preliminary information on multi-robot operation:
 
+* [https://github.com/touretzkyds/cozmo-tools/blob/master/cozmo_fsm/docs/doc_v0.3.pdf cozmo-tools] multi-robot/multi-camera facility developed by George Joseph.
+
 * [https://github.com/anki/cozmo-python-sdk/tree/master/examples/multi_robot multi_robot] folder in the Cozmo SDK examples collection.
 
 * [https://forums.anki.com/t/horseshoe-a-multi-cozmo-board-game-cozplay-14/2904 Horseshoe demo] from Team Cozplay. Source code is [https://github.com/cozplay/cozplay-demos/tree/master/horseshoe here].
