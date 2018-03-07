@@ -10,6 +10,15 @@ Your Python program should contain these lines:
     from OpenGL.GL import *
     from OpenGL.GLU import *
 
+==Installing Python OpenGL on Windows==
+You need two packages: PyOpenGL and PyOpenGL_accelerate. The windows versions on PyPI aren't good (as of March 2018). Instead, get the whl files from here:
+
+https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
+
+Make sure to get the right size (64 bits) and version that matches your Python version. These wheels include the freeglut DLL, so you don't need to install it separately.
+
+Note that the Windows code doesn't want Python string arguments 'foo', it wants bytes, which can be obtained from b'foo' or bytes('foo','utf-8').
+
 ==OpenGL Tutorials==
 
 * [https://en.wikibooks.org/wiki/OpenGL_Programming OpenGL Programming book]
