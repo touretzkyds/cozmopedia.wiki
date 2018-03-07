@@ -17,7 +17,7 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
 
 Make sure to get the right size (64 bits) and version that matches your Python version. These wheels include the freeglut DLL file, so you don't need to install it separately.
 
-Note that the Windows code doesn't want Python string arguments 'foo', it wants bytes, which can be obtained from b'foo' or bytes('foo','utf-8').
+If you're writing your own OpenGL code, not just running someone else's, note that on Windows PyOpenGL doesn't want Python string arguments 'foo', it wants bytes, which can be obtained from b'foo' or bytes('foo','utf-8').
 
 ==OpenGL Tutorials==
 
