@@ -15,7 +15,7 @@ You need two packages: PyOpenGL and PyOpenGL_accelerate. The windows versions on
 
 https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
 
-Make sure to get the right size (64 bits) and version that matches your Python version. These wheels include the freeglut DLL, so you don't need to install it separately.
+Make sure to get the right size (64 bits) and version that matches your Python version. These wheels include the freeglut DLL file, so you don't need to install it separately.
 
 Note that the Windows code doesn't want Python string arguments 'foo', it wants bytes, which can be obtained from b'foo' or bytes('foo','utf-8').
 
