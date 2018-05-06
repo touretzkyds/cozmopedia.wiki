@@ -1,3 +1,9 @@
 You can explore Cozmo's animations, triggers, and behaviors using the [https://github.com/GrinningHermit/Cozmo-Animation-Explorer Cozmo Animation Explorer] available on GitHub.
 
-More info to come...
+Animations and animation triggers are defined in the cozmo.anim module.
+
+A list of animation names (strings) can be found in robot.anim_names. You can play a specific
+animation using an AnimationNode.
+
+A list of animation triggers (_AnimTrigger objects) can be found in robot.anim_triggers. You can play a trigger using an AnimationTriggerNode.
+
