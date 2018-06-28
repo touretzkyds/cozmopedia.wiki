@@ -2,4 +2,4 @@
 
 * CS 3630: Introduction to Robotics and Perception at Georgia Tech, taught by Sonia Chernova.
 
-* University of Washington course: [https://sites.google.com/view/csep590b/home](PMP Robotics), taught by Maya Cakmak
+* University of Washington course: [https://sites.google.com/view/csep590b/home PMP Robotics], taught by Maya Cakmak
