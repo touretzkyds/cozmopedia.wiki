@@ -1,3 +1,5 @@
 * [http://www.cs.cmu.edu/afs/cs/academic/class/15494-s17 15-494/694 Cognitive Robotics] at Carnegie Mellon, taught by Dave Touretzky.
 
 * CS 3630: Introduction to Robotics and Perception at Georgia Tech, taught by Sonia Chernova.
+
+* University of Washington course: [https://sites.google.com/view/csep590b/home](PMP Robotics), taught by Maya Cakmak
