@@ -19,6 +19,12 @@ Make sure to get the right size (64 bits) and version that matches your Python v
 
 If you're writing your own OpenGL code, not just running someone else's, note that on Windows PyOpenGL doesn't want Python string arguments 'foo', it wants bytes, which can be obtained from b'foo' or bytes('foo','utf-8').
 
+==Installing OpenGL on MacOS==
+While MacOS comes with OpenGL, it does not include GLUT, which cozmo-tools requires. To install GLUT, you must have Homebrew installed. Assuming you have Homebrew, you can do:
+ brew install freeglut
+
+You will also need to install the Python packages PyOpenGL and PyOpenGL_accelerate, which can be done with pip.
+
 ==OpenGL Tutorials==
 
 * [https://en.wikibooks.org/wiki/OpenGL_Programming OpenGL Programming book]
