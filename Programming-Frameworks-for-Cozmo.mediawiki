@@ -9,6 +9,9 @@
 * [https://github.com/madfrog54321/ScratchCozmoSDK GitHub repository]
 * [https://forums.anki.com/t/scratch-extension-for-cozmo/4642 Forum post]
 
+===Cozmo Programming with Blockly===
+* [https://github.com/maxosprojects/cozmo-blockly GitHub repository]
+
 ===Cozmo driver for ROS===
 * [https://github.com/OTL/cozmo_driver GitHub repository]
 * [https://forums.anki.com/t/cozmo-ros-driver/4573 Forum post]
