@@ -1,4 +1,4 @@
 A script for building and installing OpenCV 3 with Python bindings under Ubuntu 16.04 can be found here:
-[http://www.cs.cmu.edu/afs/cs/academic/class/15494-s17/bin/install-opencv.sh install_opencv.sh]
+[http://www.cs.cmu.edu/afs/cs/academic/class/15494-s17/bin/install_opencv.sh install_opencv.sh]
 
 Note: you can pip3 install opencv-contrib-python to get most of the OpenCV functionality, but video capture will not work. Video capture is required for perched camera support in cozmo-tools.
