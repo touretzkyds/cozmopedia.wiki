@@ -4,7 +4,7 @@
 
 Cozmopedia is a project of Professor David S. Touretzky at Carnegie Mellon University.
 
-Cozmopedia is not affiliated with or authorized by Anki. Anki's official Cozmo web sites include [https://anki.com/en-us/cozmo Meet Cozmo], [https://developer.anki.com/en-us Cozmo SDK], and [https://forums.anki.com/ Cozmo SDK Forums].
+Cozmopedia is not affiliated with or authorized by Anki or Digital Dream Labs. Anki's official Cozmo web sites are no longer online. But here is an archived version of the [https://data.bit-bots.de/cozmo_sdk_doc/cozmosdk.anki.com/docs/index.html].
 
 For a radically different approach to Cozmo programming designed for beginners, try Calypso at https://Calypso.software
 
